@@ -343,8 +343,8 @@ footer{background:#1a1c22;padding:44px 0}
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "312"
+    "ratingValue": "4.8",
+    "reviewCount": "18"
   }
 }
 </script>
@@ -711,41 +711,115 @@ footer{background:#1a1c22;padding:44px 0}
 </section>
 
 <!-- REVIEWS -->
-<section id="reviews">
+<section id="reviews" itemscope itemtype="https://schema.org/LocalBusiness">
+  <meta itemprop="name" content="мойМастер — Ремонт бытовой техники" />
+  <meta itemprop="aggregateRating" content="" />
+  <div itemscope itemtype="https://schema.org/AggregateRating" itemprop="aggregateRating">
+    <meta itemprop="ratingValue" content="4.8" />
+    <meta itemprop="reviewCount" content="18" />
+    <meta itemprop="bestRating" content="5" />
+  </div>
   <div class="section-inner" style="position:relative">
     <div class="section-label">Отзывы клиентов</div>
     <div class="section-title">Нам доверяют<br>тысячи семей</div>
     <div class="reviews-grid">
-      <div class="review-card">
-        <div class="review-stars">★★★★★</div>
-        <div class="review-text">Кондиционер вообще не включался. Мастер приехал быстро, нашёл неисправность платы, заменил. Теперь работает как новый. Очень профессионально!</div>
-        <div class="review-author"><div class="review-avatar">З</div><div><div class="review-name">Зулайхо М.</div><div class="review-service">Ремонт кондиционера</div></div></div>
+
+      <div class="review-card" itemscope itemtype="https://schema.org/Review" itemprop="review">
+        <div class="review-stars" itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating">
+          <meta itemprop="ratingValue" content="5" />
+          <meta itemprop="bestRating" content="5" />
+          ★★★★★
+        </div>
+        <div class="review-text" itemprop="reviewBody">Холодильник перестал морозить. Думал покупать новый. Мастер сказал — утечка фреона. Заправил, запаял. Цена разумная, дал гарантию. Всё отлично!</div>
+        <div class="review-author">
+          <div class="review-avatar">Р</div>
+          <div>
+            <div class="review-name" itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Рустам Х.</span></div>
+            <div class="review-service">Ремонт холодильника</div>
+          </div>
+        </div>
       </div>
-      <div class="review-card">
-        <div class="review-stars">★★★★★</div>
-        <div class="review-text">Холодильник перестал морозить. Думал покупать новый. Мастер сказал — утечка фреона. Заправил, запаял. Цена разумная, дал гарантию. Всё отлично!</div>
-        <div class="review-author"><div class="review-avatar">Р</div><div><div class="review-name">Рустам Х.</div><div class="review-service">Ремонт холодильника</div></div></div>
+
+      <div class="review-card" itemscope itemtype="https://schema.org/Review" itemprop="review">
+        <div class="review-stars" itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating">
+          <meta itemprop="ratingValue" content="5" />
+          <meta itemprop="bestRating" content="5" />
+          ★★★★★
+        </div>
+        <div class="review-text" itemprop="reviewBody">Стиральная машина стала шуметь сильно при отжиме. Мастер сразу определил — подшипники. Заменил прямо на месте, не увозил. Машина теперь тихая. Спасибо!</div>
+        <div class="review-author">
+          <div class="review-avatar">Г</div>
+          <div>
+            <div class="review-name" itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Гуля Ю.</span></div>
+            <div class="review-service">Ремонт стиральной машины</div>
+          </div>
+        </div>
       </div>
-      <div class="review-card">
-        <div class="review-stars">★★★★★</div>
-        <div class="review-text">Стиральная машина стала шуметь. Мастер сразу определил — подшипники. Заменил прямо на месте, не увозил. Машина теперь тихая. Спасибо большое!</div>
-        <div class="review-author"><div class="review-avatar">Г</div><div><div class="review-name">Гуля Ю.</div><div class="review-service">Ремонт стиральной машины</div></div></div>
+
+      <div class="review-card" itemscope itemtype="https://schema.org/Review" itemprop="review">
+        <div class="review-stars" itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating">
+          <meta itemprop="ratingValue" content="5" />
+          <meta itemprop="bestRating" content="5" />
+          ★★★★★
+        </div>
+        <div class="review-text" itemprop="reviewBody">Пылесос Dyson сломался — другие сервисы не брались. Здесь нашли запчасть и починили за день. Работает отлично уже 4 месяца!</div>
+        <div class="review-author">
+          <div class="review-avatar">К</div>
+          <div>
+            <div class="review-name" itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Камола Н.</span></div>
+            <div class="review-service">Ремонт пылесоса</div>
+          </div>
+        </div>
       </div>
-      <div class="review-card">
-        <div class="review-stars">★★★★★</div>
-        <div class="review-text">Пылесос Dyson сломался — другие сервисы не брались. Здесь нашли запчасть и починили. Работает отлично уже 4 месяца!</div>
-        <div class="review-author"><div class="review-avatar">К</div><div><div class="review-name">Камола Н.</div><div class="review-service">Ремонт пылесоса</div></div></div>
+
+      <div class="review-card" itemscope itemtype="https://schema.org/Review" itemprop="review">
+        <div class="review-stars" itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating">
+          <meta itemprop="ratingValue" content="5" />
+          <meta itemprop="bestRating" content="5" />
+          ★★★★★
+        </div>
+        <div class="review-text" itemprop="reviewBody">Микроволновка перестала греть. Приехал мастер, объяснил причину, назвал цену заранее. Заменил магнетрон быстро. Приятно работать с честными людьми!</div>
+        <div class="review-author">
+          <div class="review-avatar">И</div>
+          <div>
+            <div class="review-name" itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Ирода С.</span></div>
+            <div class="review-service">Ремонт микроволновки</div>
+          </div>
+        </div>
       </div>
-      <div class="review-card">
-        <div class="review-stars">★★★★★</div>
-        <div class="review-text">Микроволновка перестала греть. Приехал мастер, объяснил причину, назвал цену заранее. Заменил магнетрон быстро. Приятно работать с честными людьми!</div>
-        <div class="review-author"><div class="review-avatar">И</div><div><div class="review-name">Ирода С.</div><div class="review-service">Ремонт микроволновки</div></div></div>
+
+      <div class="review-card" itemscope itemtype="https://schema.org/Review" itemprop="review">
+        <div class="review-stars" itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating">
+          <meta itemprop="ratingValue" content="5" />
+          <meta itemprop="bestRating" content="5" />
+          ★★★★★
+        </div>
+        <div class="review-text" itemprop="reviewBody">Обращаюсь уже четвёртый раз — разная техника. Всегда быстро, качественно, цены честные. Рекомендую всем соседям и знакомым без колебаний!</div>
+        <div class="review-author">
+          <div class="review-avatar">Ф</div>
+          <div>
+            <div class="review-name" itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Фарход Т.</span></div>
+            <div class="review-service">Постоянный клиент</div>
+          </div>
+        </div>
       </div>
-      <div class="review-card">
-        <div class="review-stars">★★★★★</div>
-        <div class="review-text">Обращаюсь уже четвёртый раз — разная техника. Всегда быстро, качественно, цены честные. Рекомендую всем соседям и знакомым без колебаний!</div>
-        <div class="review-author"><div class="review-avatar">Ф</div><div><div class="review-name">Фарход Т.</div><div class="review-service">Постоянный клиент</div></div></div>
+
+      <div class="review-card" itemscope itemtype="https://schema.org/Review" itemprop="review">
+        <div class="review-stars" itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating">
+          <meta itemprop="ratingValue" content="5" />
+          <meta itemprop="bestRating" content="5" />
+          ★★★★★
+        </div>
+        <div class="review-text" itemprop="reviewBody">Объяснил причину поломки и дал советы по уходу. Мастер очень внимательный, работу сделал аккуратно. Буду обращаться ещё!</div>
+        <div class="review-author">
+          <div class="review-avatar">З</div>
+          <div>
+            <div class="review-name" itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Зулайхо М.</span></div>
+            <div class="review-service">Ремонт техники</div>
+          </div>
+        </div>
       </div>
+
     </div>
   </div>
 </section>
